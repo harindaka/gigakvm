@@ -33,6 +33,13 @@ The tool also supports Gigabyte's source-selector vendor command (`0x2D`),
 standard MCCS VCP commands, and raw vendor payloads for probing firmware that
 differs from the documented codes.
 
+## Windows (PowerShell)
+
+Windows cannot carry Gigabyte's multi-byte KVM vendor command through the
+standard DDC/CI API, so there is a PowerShell alternative that drives the same
+command over the monitor's USB HID bridge:
+**[src/windows/README.md](src/windows/README.md)**.
+
 ## Requirements
 
 - Linux with `/dev/i2c-*` (the `i2c-dev` kernel module; loaded automatically on

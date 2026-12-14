@@ -41,16 +41,20 @@ Look for a `HID-compliant vendor-defined device` under Human Interface Devices.
 
 ## Usage
 
+From the repository root:
+
 ```powershell
 # Switch the KVM to the USB-C upstream
-powershell -NoProfile -ExecutionPolicy Bypass -File .\gigakvm.ps1 -Side type-c
+powershell -NoProfile -ExecutionPolicy Bypass -File .\src\windows\gigakvm.ps1 -Side type-c
 
 # Switch back to USB-B
-powershell -NoProfile -ExecutionPolicy Bypass -File .\gigakvm.ps1 -Side usb-b
+powershell -NoProfile -ExecutionPolicy Bypass -File .\src\windows\gigakvm.ps1 -Side usb-b
 
 # Show the HID path and packet without sending it
-powershell -NoProfile -ExecutionPolicy Bypass -File .\gigakvm.ps1 -Side type-c -DryRun
+powershell -NoProfile -ExecutionPolicy Bypass -File .\src\windows\gigakvm.ps1 -Side type-c -DryRun
 ```
+
+Or run it from this directory with `-File .\gigakvm.ps1`.
 
 If you renamed or remapped the device, pass `-VendorId` / `-ProductId`.
 
